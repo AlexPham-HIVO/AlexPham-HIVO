@@ -1,50 +1,31 @@
-<h1 align="center">Hi, I'm Alex 👋 </h1>
-<h3 align="center">A software engineer who pursues building useful software systems</h3>
+# Hi, I'm Alex 👋
 
-![](https://komarev.com/ghpvc/?username=AlexPham-HIVO)
+**Full-stack software engineer based in Hanoi, Vietnam.**
 
-### About me
+I build web features end to end, from the database query to the button you click.
 
-Currently, I am interested in web development and system architecture.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/pthieu1/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hieu.pt183535@gmail.com)
+[![Personal GitHub](https://img.shields.io/badge/Personal_GitHub-1f2328?style=flat-square&logo=github&logoColor=white)](https://github.com/HieuPham2000)
 
-### How to reach me 📫
+## 🛠️ Tech
 
-[![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pthieu1/)
-[![image](https://img.shields.io/badge/Facebook-0866ff?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/fb.pthieu1/)
-[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hieu.pt183535@gmail.com)
+**Every day**
 
-Look at my other Github Account: [HieuPham2000](https://github.com/HieuPham2000)
+![TypeScript, JavaScript, React, Material UI, Node.js, MongoDB, AWS, Git](https://skillicons.dev/icons?i=ts,js,react,materialui,nodejs,mongodb,aws,git)
 
-[![image](https://img.shields.io/badge/GitHub-1f2328?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HieuPham2000)
+Plus Meteor, Vitest and Playwright.
 
-### Knowledge and skills 📖
+**Also worked with**
 
-- Web development
-- Core knowledge: Network, Data Structure & Algorithm, OOP,...
-- Front-end: HTML, SASS/CSS, Vanilla Javascript, JQuery, React,...
-- Back-end: Meteorjs, Node.js, C#, ASP.NET Core, Restful API,...
-- Database: MySQL, MariaDB, MongoDB...
-- Other: Redis, AWS,...
-- ...
+![C#, .NET, MySQL, Redis, Sass, Unity](https://skillicons.dev/icons?i=cs,dotnet,mysql,redis,sass,unity)
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,scss,js,jquery,react)](https://skillicons.dev)
+## 🐍 Contributions
 
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,nodejs,npm)](https://skillicons.dev)
+Most of my code is in private repositories, but the snake gets fed either way.
 
-[![My Skills](https://skillicons.dev/icons?i=redis,mysql,mongodb)](https://skillicons.dev)
-
-[![My Skills](https://skillicons.dev/icons?i=visualstudio,vscode,unity,git,github,postman)](https://skillicons.dev)
-
-### Github Activities :runner: :runner: :runner:
-
-<div align="center">
-
-<a href="https://github.com/AlexPham-HIVO">
-  <img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexPham-HIVO&langs_count=6&layout=donut" style="margin-right: 20px"/>
-</a>
-
-<a href="https://github.com/AlexPham-HIVO">
-  <img align="top" src="https://github-readme-stats.vercel.app/api?username=AlexPham-HIVO" />
-</a>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexPham-HIVO/AlexPham-HIVO/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlexPham-HIVO/AlexPham-HIVO/output/snake.svg" />
+  <img alt="A snake eating the squares of my contribution graph" src="https://raw.githubusercontent.com/AlexPham-HIVO/AlexPham-HIVO/output/snake.svg" />
+</picture>

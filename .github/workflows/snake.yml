@@ -1,0 +1,47 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
+
+      # The action has no speed option, but each SVG uses one duration for every animation.
+      - name: Slow the snake down
+        env:
+          SLOWDOWN: 2
+        run: perl -pi -e 's/\b(\d+)ms\b/int($1 * $ENV{SLOWDOWN}) . "ms"/ge' dist/snake.svg dist/snake-dark.svg
+
+      # Force-push a single commit so the daily images don't pile up in the history.
+      - name: Publish the images to the output branch
+        working-directory: dist
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          test -s snake.svg && test -s snake-dark.svg
+          git init -q -b output
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add snake.svg snake-dark.svg
+          git commit -qm 'chore: Update the contribution snake'
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
